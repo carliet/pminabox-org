@@ -42,7 +42,7 @@ Then open <http://localhost:8080>.
 GitHub Pages serves from `main` at the repo root. The `CNAME` file pins the custom domain to `pm-in-a-box.org`. DNS at the registrar should point:
 
 - Apex `pm-in-a-box.org` → GitHub Pages A records: `185.199.108.153`, `185.199.109.153`, `185.199.110.153`, `185.199.111.153`
-- `www.pm-in-a-box.org` CNAME → `<org>.github.io`
+- `www.pm-in-a-box.org` CNAME → `carliet.github.io`
 
 ## License
 
